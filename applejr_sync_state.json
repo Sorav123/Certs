@@ -40,58 +40,58 @@
         "updated": "2026-09-12T10:34:21+00:00"
     },
     "cert:de8773aad61da54e2936d34be0def2d4": {
-        "sha": "a2da81261ccef732c8e860eae4fd6077df26cadc0dc826b515215b62e9c50006",
-        "updated": "2026-12-05T15:28:05+00:00",
+        "sha": "ca5643fad0e9a09420380d30575080319a2c04a6d15bc585759d9f9ff6e11760",
+        "updated": "2026-12-06T15:30:25+00:00",
         "pushed": true
     },
     "cert:f2e20b2bec2b47668089d625dc024328": {
-        "sha": "7f70550ff3b9d6b748f4c873a8269eb11b8d2b9086c377de1e6c8093fc3ff0fa",
-        "updated": "2026-12-05T15:28:07+00:00",
+        "sha": "149f4cc3cf861b3f6844f8e0b8a676bf32057f7e11aab4d15c7f1bdb7a6970bd",
+        "updated": "2026-12-06T15:30:28+00:00",
         "pushed": true
     },
     "cert:f6db313014f9ce2407fa183bdd44f359": {
-        "sha": "91be503c42e35cf9f6cbde8042d8be8b31799382174b4d1de3f9d6ce2e093e5d",
-        "updated": "2026-12-05T15:28:08+00:00",
+        "sha": "8cb1956e1068786bb80d1bd38b90a882dc6189d120b5929b6c9d155798f6cf2f",
+        "updated": "2026-12-06T15:30:30+00:00",
         "pushed": true
     },
     "cert:4be8ed2fd0a0a7a4c3c25d77d1711581": {
-        "sha": "783b6999f50427a22e7d2b30776f3f09fce9a193c025faf985ef8ac7b0be8f18",
-        "updated": "2026-12-05T15:28:09+00:00",
+        "sha": "3883eb10a852aded6cc2cfd1143c0a41d821acdc87edf10df908c5088c04c746",
+        "updated": "2026-12-06T15:30:33+00:00",
         "pushed": true
     },
     "cert:84acda23d00987c8729d546bb71b8710": {
-        "sha": "883ecb9da4f49dc4872b2b37de12f2fbf037ad38c9864baa2cecebd276f3204b",
-        "updated": "2026-12-05T15:28:10+00:00",
+        "sha": "13c427e3704c8a33337491635de16b6cd16cf5cc2f8265afc4edee34097f0a7a",
+        "updated": "2026-12-06T15:30:35+00:00",
         "pushed": true
     },
     "cert:6848ffad1500d2d750be9700ecd6c3bf": {
-        "sha": "11617f5a0239b95354451393aad4a08c0ea09fbb1157babfb62fc3e463ffd072",
-        "updated": "2026-12-05T15:28:12+00:00",
+        "sha": "f26c63ed2ca9dddce7035bbd44daa3fcd3f412e4c1aa24b0758b26bd5d331d27",
+        "updated": "2026-12-06T15:30:37+00:00",
         "pushed": true
     },
     "cert:614a75f21c1ea76ab4755130a9d0db7f": {
-        "sha": "d6a9cee89bd660047ce0e29c02db1279688361314763761c52095bc3f34fa6be",
-        "updated": "2026-12-05T15:28:13+00:00",
+        "sha": "8ade995148756706e73608ceec172d1de5e5daa23368b9510321c06a22e5591e",
+        "updated": "2026-12-06T15:30:40+00:00",
         "pushed": true
     },
     "cert:7e4f7b835a167ace5ea462744f23df36": {
-        "sha": "817e4ee683c7d9cdc6e1c817e01456de61e1cb3f9a1ec6c9dc18081a8334f8c1",
-        "updated": "2026-12-05T15:28:15+00:00",
+        "sha": "ca4373837f0fb474c41493aac7af47a95247dc5c54905b51ce43127ba82d9509",
+        "updated": "2026-12-06T15:30:42+00:00",
         "pushed": true
     },
     "cert:f154dec49c2c0602aa208c19718f67a1": {
-        "sha": "15fe2fac398a39d86d1d96b3e0015e3abb3d15ea4de53a4dbe00c69130319ebf",
-        "updated": "2026-12-05T15:28:16+00:00",
+        "sha": "075f147f5e0eaf3d0d15b9d14b6310dba2298b533dd7e51a19301336a681e6fd",
+        "updated": "2026-12-06T15:30:44+00:00",
         "pushed": true
     },
     "cert:a8db60601bce04e776add8f5600f8e8b": {
-        "sha": "15d6cf2bbac72606a0c8d3efd0950137223119e18649a094a639348473854c90",
-        "updated": "2026-12-05T15:28:17+00:00",
+        "sha": "44d26d61e4c34f5704ade2f1b904f429303246e02a584e7a6e4c09647f401d79",
+        "updated": "2026-12-06T15:30:47+00:00",
         "pushed": true
     },
     "cert:33242d61c78947641b7bd7ac38cb3336": {
-        "sha": "7bbc9383c0dd315d7bf5d01a248eed7c612cfb700d23baaec23d8188ccac54bb",
-        "updated": "2026-12-05T15:28:19+00:00",
+        "sha": "237eb43afede73c5d878e5f620448c069e718fc8e96031e3fd5279a8c8909cfc",
+        "updated": "2026-12-06T15:30:49+00:00",
         "pushed": true
     },
     "plist:Esign\/Esign_HSBC_Bank.plist": {
@@ -321,5 +321,10 @@
     "plist:Esign\/Esign_HSBC_NEW_SERVER.plist": {
         "sha": "e17b6e5f75e4820e8e17af3877b1ec7c9db883893b25d87476670ad9c86ba5af",
         "updated": "2026-10-31T12:06:49+00:00"
+    },
+    "cert:3208851b31017c015b2c3442c9b0c7e9": {
+        "sha": "58b349dead2c7a66121ae0229eefdf520686811291fc22ddaa3b74e43f130018",
+        "updated": "2026-12-06T15:30:21+00:00",
+        "pushed": true
     }
 }
