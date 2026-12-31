@@ -331,5 +331,65 @@
         "sha": "b3c884cbb2b7b9e685e52a46bca7f27c1d8610f136f90640e90d188703a87119",
         "updated": "2026-12-31T14:15:13+00:00",
         "pushed": true
+    },
+    "cert:Certs\/Yonsei.zip": {
+        "source_sha": "26e82b4762e94524ff70187d742ac27a5ff1b16290ead6cbcff15071c1b669d2",
+        "sha": "6ef8a2c5ed3164e07ec949380869051fbb4c3100ff1ff31a7eafb6fd15a100b0",
+        "updated": "2026-12-31T18:41:11+00:00"
+    },
+    "cert:Certs\/HSBC_Bank.zip": {
+        "source_sha": "a05b88d1dc662da1b5e700e06230d4aa33ac0a144ba5285989dcd0e0eb1fa46f",
+        "sha": "65cd5eac8ff73acb95cf4cddcdf9611d23f20090d6a223deabd5cc632a371257",
+        "updated": "2026-12-31T18:41:13+00:00"
+    },
+    "cert:Certs\/Jiangsu_Simcere.zip": {
+        "source_sha": "f54fe1af787e05cce4ea7504edffe8440a07612540262e6cbdb4beb90566c16b",
+        "sha": "f0f074f950fba84c74ead3c78cf14992126bf17b6c858f6b488820e68c3d03f4",
+        "updated": "2026-12-31T18:41:15+00:00"
+    },
+    "cert:Certs\/Vietnam_Rubber.zip": {
+        "source_sha": "08e5533b4066e0d397ff0cf819590eaa8a7daaabec838b48cf00e3b203e31098",
+        "sha": "6eec0ca4909a4c654388234540b141e523b5fbbce83f7e0b59a8595d8fcfa112",
+        "updated": "2026-12-31T18:41:16+00:00"
+    },
+    "cert:Certs\/Moving_Increasingly.zip": {
+        "source_sha": "cf4b32deb87c61a7a9716a94e8f03ae63957853604a4578cea8b511e5aacdb33",
+        "sha": "8dbdac1f9c9e1559b4357ccdb89f1a72fb590644a546f80df8ee6ccd371de370",
+        "updated": "2026-12-31T18:41:18+00:00"
+    },
+    "cert:Certs\/Vietnam_Airlines.zip": {
+        "source_sha": "a81bac3d0498383964b29804e00f4a30d7c9e12d1044595f1c675b2401eaccfc",
+        "sha": "7b0a8a13b9cdb7530b4defbb667380af682b67b6281119895ad2ce841511a08d",
+        "updated": "2026-12-31T18:41:19+00:00"
+    },
+    "cert:Certs\/China_Telecom.zip": {
+        "source_sha": "b6ab7d6c52a25134fdbba4a067646036e571bf37aa8a206d998dd8919ed2b442",
+        "sha": "01dc41c31997ce6bc5dbd4a2e7768615f06f700e98d2ae7c28566e8d6c72ba06",
+        "updated": "2026-12-31T18:41:22+00:00"
+    },
+    "cert:Certs\/Xibei.zip": {
+        "source_sha": "a7093d175dc8d313d9046ec7181278262f7a8d8d7402f3def1d24f76e3eb68d9",
+        "sha": "5429632b458d6031d4457bb3aa98a37a56596d2782d863828c7160c3006a1c5c",
+        "updated": "2026-12-31T18:41:24+00:00"
+    },
+    "cert:Certs\/Aramco_Services_Company.zip": {
+        "source_sha": "a256e0c9600b5dfe53097e4d18695b1a76f5716f3bce15873b6ebfe059447827",
+        "sha": "53ba89ad6b93830cb6f5befa4e465600a889b91038c145839d9aae729e607b7b",
+        "updated": "2026-12-31T18:41:25+00:00"
+    },
+    "cert:Certs\/Luoyang_Postal.zip": {
+        "source_sha": "44cc39a5556d2b4e287720ee20a690db1787482a8a1814bf06816f5a3777e1b6",
+        "sha": "c9f63b50eff5e5548ac6dc7be4751b56651cbe7fdfa4913d86a212949ab8da99",
+        "updated": "2026-12-31T18:41:27+00:00"
+    },
+    "cert:Certs\/Qingdao.zip": {
+        "source_sha": "78f9abcf146bea3c01f429aad19da343b6256afb4914f2958999eb23a0abbccb",
+        "sha": "7ffe688f12b92fed5ec1fc7a41fbf38f33e066a597e9f58ac2f0af51cad37564",
+        "updated": "2026-12-31T18:41:29+00:00"
+    },
+    "cert:Certs\/XL_AXIATA_PT_TBK.zip": {
+        "source_sha": "11cf0b18f8e0d35f3c210cf9eae0c6731c72785729fb83d9ee35a098108e5a55",
+        "sha": "e2a0d660f429a2a8126e7e20f8759ac911fb2eb2ea00c1cd87d0520748266ca1",
+        "updated": "2026-12-31T18:41:30+00:00"
     }
 }
